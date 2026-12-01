@@ -2,7 +2,7 @@
 
 A responsive personal portfolio built with plain HTML, CSS and JavaScript.
 
-**Live site:** _add your URL after deployment_
+**Live site:** https://ananyappoojarycoder.github.io/portfolio/
 
 ## Features
 - Sticky navbar with mobile menu
